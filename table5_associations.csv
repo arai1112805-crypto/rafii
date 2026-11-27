@@ -1,0 +1,6 @@
+relationship,Spearman rho,BCa 95% CI,permutation p,Pearson r,p
+Access - World Cybercrime Index,0.418,"[-0.117, 0.724]",0.122,0.378,0.165
+Access - Gini coefficient,0.114,"[-0.393, 0.593]",0.684,0.028,0.921
+Access - non-performing loans,-0.327,"[-0.786, 0.376]",0.236,-0.033,0.906
+"Access - risk block, core",-0.125,"[-0.591, 0.394]",0.658,-0.139,0.62
+"Access - risk block, extended",-0.057,"[-0.550, 0.451]",0.839,0.09,0.75

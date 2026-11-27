@@ -1,0 +1,16 @@
+country,account_pct_adults,account_year,card_pct_adults,card_year,mobile_pct_account_holders,mobile_year,mobile_flag,mobile_pct_adults_derived,npl_pct_gross_loans,npl_year,npl_flag,gini_0_1,gini_year,gini_flag,wci_0_100,wci_year
+Belarus,89.0,2021,80.0,2021,62.58,2023,b; national source (National Bank of the Republic of Belarus),55.7,2.9,2024,,0.24,2020,a; pre-window exception,3.87,2021
+Brazil,86.0,2021,13.0,2021,84.0,2021,,72.2,2.7,2024,,0.51,2024,,8.93,2021
+China,89.0,2021,83.0,2021,89.0,2021,,79.2,1.5,2024,"c; domestic regulatory classification (IPAF Asia, 2024)",0.36,2022,,27.86,2021
+Ghana,78.0,2021,15.0,2021,68.0,2021,,53.0,21.7,2024,,0.441,2024,e; Ministry of Finance of Ghana,3.58,2021
+India,89.0,2021,8.0,2021,78.0,2021,,69.4,2.5,2024,,0.25,2022,,6.13,2021
+Iran,91.0,2021,72.0,2021,90.0,2021,,81.9,11.1,2021,,0.351,2023,,4.78,2021
+Kazakhstan,87.0,2021,29.0,2021,81.0,2021,,70.5,3.0,2024,,0.291,2021,e; Bureau of National Statistics of Kazakhstan,1.67,2021
+Moldova,59.0,2021,41.0,2021,64.0,2021,,37.8,4.2,2024,,0.261,2023,,2.57,2021
+Nigeria,63.0,2021,20.0,2021,45.0,2021,,28.4,4.9,2024,,0.3389,2022,e; World Bank PIP,21.28,2021
+Romania,71.0,2021,65.0,2021,69.0,2021,,49.0,2.7,2024,,0.291,2023,,14.83,2021
+Russia,81.0,2021,86.0,2021,90.0,2021,,72.9,5.1,2021,,0.33,2023,,58.39,2021
+South Africa,81.0,2021,36.0,2021,85.0,2021,,68.8,4.5,2024,,0.54,2022,e; Africa Check,2.58,2021
+Ukraine,88.0,2021,82.0,2021,84.0,2021,,73.9,30.3,2024,,0.44,2024,"d; income-based microsimulation (World Bank, 2025)",36.44,2021
+United Kingdom,99.0,2021,88.0,2021,100.0,2021,,99.0,1.0,2024,,0.32,2021,,9.01,2021
+United States,97.0,2021,86.0,2021,95.0,2021,,92.2,0.9,2024,,0.411,2024,,25.01,2021

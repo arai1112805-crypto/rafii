@@ -1,0 +1,201 @@
+
+=== Table 3: normalization goalposts and distribution diagnostics ===
+                                                        L     M     U                                                                                                                      reference point skewness kurtosis (excess) JRC flag
+indicator                                                                                                                                                                                                                                     
+Account ownership, %                                    0    50   100                                                                                                            Natural bounds of a share    -0.92              0.36    False
+Card usage, %                                           0    50   100                                                                                                            Natural bounds of a share    -0.26             -1.81    False
+Mobile banking, % of adults                             0    50   100                                                                                                            Natural bounds of a share    -0.43             -0.01    False
+Non-performing loans, %                                 0     5    30  5% (EBA high-NPL threshold) = 0.5; 30% (median peak NPL in systemic crises, low- and middle-income countries) = 1; piecewise linear     2.23              4.42     True
+Gini coefficient                                      0.2   0.4   0.6                                                                                                0.40 (international alert line) = 0.5     0.65             -0.46    False
+World Cybercrime Index                                  0    30    60                                                                                    Highest score in the 97-country index, approx. 60     1.61              2.53    False
+Internet fraud share (national variant)                 0   0.5     1                                                                                                            Natural bounds of a share     None              None     None
+Non-performing loans, after piecewise normalization  None  None  None                                                                                                                                 None     1.04              0.76    False
+
+=== Shares of the average risk load ===
+                        npl   gini    wci
+theoretical core      0.156  0.844    NaN
+            extended  0.115  0.623  0.263
+goalpost    core      0.504  0.496    NaN
+            extended  0.383  0.377  0.240
+
+=== Statistical coherence: correlation of each normalized indicator with its block ===
+         access  risk core  risk ext.
+acc        0.80        NaN        NaN
+card       0.87        NaN        NaN
+mob_pop    0.86        NaN        NaN
+npl         NaN       0.84       0.74
+gini        NaN       0.78       0.65
+wci         NaN        NaN       0.64
+
+=== Table 4: RAFII, core and extended ===
+                    A  R_core  RAFII_core  premium  R_ext  RAFII_ext  rank_A  rank_core  rank_ext  RAFII_min weaker_block
+country                                                                                                                  
+United Kingdom  0.953   0.200       0.873    0.003  0.183      0.882       1          1         1      0.800         risk
+United States   0.917   0.309       0.796    0.008  0.345      0.775       2          2         3      0.691         risk
+China           0.837   0.275       0.779    0.002  0.338      0.744       3          3         4      0.725         risk
+Belarus         0.749   0.195       0.776    0.001  0.151      0.797       7          4         2      0.749       access
+Russia          0.800   0.414       0.685    0.008  0.600      0.566       6          5        12      0.586         risk
+Romania         0.617   0.249       0.681    0.003  0.248      0.681      10          6         8      0.617       access
+Kazakhstan      0.622   0.264       0.676    0.002  0.185      0.712       8          7         6      0.622       access
+India           0.555   0.188       0.671    0.012  0.159      0.683      12          8         7      0.555       access
+Iran            0.816   0.500       0.639    0.019  0.360      0.723       4          9         5      0.500         risk
+Moldova         0.459   0.286       0.572    0.014  0.205      0.604      14         10         9      0.459       access
+Brazil          0.571   0.522       0.522    0.002  0.398      0.586      11         11        10      0.478         risk
+South Africa    0.619   0.650       0.466    0.019  0.448      0.585       9         12        11      0.350         risk
+Nigeria         0.371   0.419       0.465    0.012  0.397      0.473      15         13        14      0.371       access
+Ukraine         0.813   0.800       0.403    0.103  0.736      0.463       5         14        15      0.200         risk
+Ghana           0.487   0.718       0.370    0.014  0.499      0.494      13         15        13      0.282         risk
+Mean (SD) core 0.625 (0.153); extended 0.651 (0.125)
+
+=== Decomposition: share of each indicator in the country's risk load ===
+                core: NPL  core: Gini  ext: NPL  ext: Gini  ext: WCI
+country                                                             
+United Kingdom       0.25        0.75      0.18       0.55      0.27
+United States        0.15        0.85      0.09       0.51      0.40
+China                0.27        0.73      0.15       0.39      0.46
+Belarus              0.74        0.26      0.64       0.22      0.14
+Russia               0.61        0.39      0.28       0.18      0.54
+Romania              0.54        0.46      0.36       0.31      0.33
+Kazakhstan           0.57        0.43      0.54       0.41      0.05
+India                0.67        0.33      0.52       0.26      0.21
+Iran                 0.62        0.38      0.58       0.35      0.07
+Moldova              0.73        0.27      0.68       0.25      0.07
+Brazil               0.26        0.74      0.23       0.65      0.12
+South Africa         0.35        0.65      0.34       0.63      0.03
+Nigeria              0.59        0.41      0.41       0.29      0.30
+Ukraine              0.62        0.37      0.45       0.27      0.28
+Ghana                0.58        0.42      0.56       0.40      0.04
+
+=== Table A2: normalized values and block scores ===
+                a_acc  a_card  a_mob      A  r_NPL  r_Gini  r_WCI  R_core  R_ext
+country                                                                         
+United Kingdom   0.99    0.88  0.990  0.953  0.100   0.300  0.150   0.200  0.183
+United States    0.97    0.86  0.922  0.917  0.090   0.527  0.417   0.309  0.345
+China            0.89    0.83  0.792  0.837  0.150   0.400  0.464   0.275  0.338
+Belarus          0.89    0.80  0.557  0.749  0.290   0.100  0.064   0.195  0.151
+Russia           0.81    0.86  0.729  0.800  0.502   0.325  0.973   0.414  0.600
+Romania          0.71    0.65  0.490  0.617  0.270   0.227  0.247   0.249  0.248
+Kazakhstan       0.87    0.29  0.705  0.622  0.300   0.227  0.028   0.264  0.185
+India            0.89    0.08  0.694  0.555  0.250   0.125  0.102   0.188  0.159
+Iran             0.91    0.72  0.819  0.816  0.622   0.377  0.080   0.500  0.360
+Moldova          0.59    0.41  0.378  0.459  0.420   0.152  0.043   0.286  0.205
+Brazil           0.86    0.13  0.722  0.571  0.270   0.775  0.149   0.522  0.398
+South Africa     0.81    0.36  0.688  0.619  0.450   0.850  0.043   0.650  0.448
+Nigeria          0.63    0.20  0.284  0.371  0.490   0.347  0.355   0.419  0.397
+Ukraine          0.88    0.82  0.739  0.813  1.000   0.600  0.607   0.800  0.736
+Ghana            0.78    0.15  0.530  0.487  0.834   0.602  0.060   0.718  0.499
+Access vs RAFII core: Spearman 0.675, Kendall 0.543, mean |displacement| 2.53, max 9 (Ukraine)
+Access vs RAFII extended: Spearman 0.593, Kendall 0.467, mean |displacement| 2.80, max 10 (Ukraine)
+Core vs extended: Spearman 0.846
+
+=== Table 5: associations within the sample ===
+                                Spearman rho       BCa 95% CI permutation p Pearson r      p
+relationship                                                                                
+Access - World Cybercrime Index        0.418  [-0.117, 0.724]         0.122     0.378  0.165
+Access - Gini coefficient              0.114  [-0.393, 0.593]         0.684     0.028  0.921
+Access - non-performing loans         -0.327  [-0.786, 0.376]         0.236    -0.033  0.906
+Access - risk block, core             -0.125  [-0.591, 0.394]         0.658    -0.139   0.62
+Access - risk block, extended         -0.057  [-0.550, 0.451]         0.839      0.09   0.75
+Access (mobile per account holder) - WCI: (np.float64(0.539), array([-0.05 ,  0.777]), np.float64(0.041))
+Access - WCI excluding Kazakhstan: (np.float64(0.451), array([-0.101,  0.785]), np.float64(0.108))
+Leave-one-out (mobile per account holder): 0.48 to 0.69
+Single access indicator acc - WCI: rho = 0.197
+Single access indicator card - WCI: rho = 0.534
+Single access indicator mob_pop - WCI: rho = 0.407
+
+=== Table 6, Panel A: methodological alternatives (vs core baseline) ===
+                                          Spearman rho mean abs. rank shift max. rank shift                                                                                largest move
+specification                                                                                                                                                                          
+Additive (fully compensatory)                    0.986                  0.4               2                                                                                Ukraine up 2
+Harmonic mean                                    0.989                  0.4               1  Russia down 1; Romania up 1; South Africa down 1; Ukraine down 1; Ghana up 1; Nigeria up 1
+Bottleneck min(A, S)                             0.961                 0.93               2                          United States down 2; Belarus up 2; Kazakhstan up 2; Russia down 2
+Weights 0.7 access / 0.3 risk                     0.95                 0.93               3                                                                     Iran up 3; Ukraine up 3
+Weights 0.3 access / 0.7 risk                    0.936                  1.2               3                                                                   Russia down 3; India up 3
+Extended version (adds WCI)                      0.846                 1.73               7                                                                               Russia down 7
+Risk block: Gini only                            0.764                  2.4               7                                                                        United States down 7
+Risk block: NPL only                             0.914                  1.2               4                                                                  Russia down 4; Brazil up 4
+Access excluding account ownership               0.986                  0.4               2                                                                                   Iran up 2
+Access excluding card usage                      0.925                  1.2               5                                                                                  India up 5
+Access excluding mobile banking                  0.971                  0.8               2                                                                  Belarus up 2; Nigeria up 2
+Mobile banking per account holder                0.993                 0.27               1                              Russia down 1; Romania up 1; South Africa down 1; Nigeria up 1
+Normalization: theoretical maxima                0.896                 1.33               5                                                                                Ukraine up 5
+Normalization: min-max on observed values        0.957                 0.93               3                                                                              Romania down 3
+Normalization: percentile ranks                  0.954                 0.93               3                                                                                  India up 3
+
+=== Table 6, Panel B: treatment of the NPL ratio (core version) ===
+                                                         Spearman rho mean abs. rank shift max. rank shift mean displacement from access rank rank Iran rank Ukraine rank Ghana     last      countries at cap JRC flag after normalization
+treatment of the NPL ratio                                                                                                                                                                                                                 
+Baseline: piecewise, 5% = 0.5, upper goalpost 30%                 1.0                  0.0               0                               2.53         9           14         15    Ghana               Ukraine                        False
+Linear, upper goalpost 10% (Iran, Ghana, Ukraine capped)        0.989                 0.27               2                                2.8        11           14         15    Ghana  Iran, Ukraine, Ghana                        False
+Linear, upper goalpost 15%                                      0.996                 0.13               1                               2.67         9           14         15    Ghana        Ukraine, Ghana                        False
+Linear, upper goalpost 20%                                      0.989                 0.27               2                                2.8         9           14         15    Ghana        Ukraine, Ghana                        False
+Linear, upper goalpost 30%                                      0.979                 0.67               2                               2.67         8           15         14  Ukraine               Ukraine                         True
+Linear, no cap (upper goalpost = sample maximum)                0.979                 0.67               2                               2.67         8           15         14  Ukraine                  none                         True
+Piecewise, 5% = 0.5, upper goalpost 20%                           1.0                  0.0               0                               2.53         9           14         15    Ghana        Ukraine, Ghana                        False
+Piecewise, 5% = 0.5, upper goalpost 40%                         0.989                 0.27               2                                2.4         9           12         15    Ghana                  none                        False
+Logarithmic, ln(1 + x)/ln(31)                                   0.993                 0.27               1                                2.8         9           14         15    Ghana               Ukraine                        False
+
+=== Table 6, Panel B: ranks of all countries ===
+                Baseline: piecewise, 5% = 0.5, upper goalpost 30%  Linear, upper goalpost 10% (Iran, Ghana, Ukraine capped)  Linear, upper goalpost 15%  Linear, upper goalpost 20%  Linear, upper goalpost 30%  Linear, no cap (upper goalpost = sample maximum)  Piecewise, 5% = 0.5, upper goalpost 20%  Piecewise, 5% = 0.5, upper goalpost 40%  Logarithmic, ln(1 + x)/ln(31)
+country                                                                                                                                                                                                                                                                                                                                                                           
+United Kingdom                                                  1                                                         1                           1                           1                           1                                                 1                                        1                                        1                              1
+United States                                                   2                                                         2                           2                           3                           3                                                 3                                        2                                        2                              2
+China                                                           3                                                         3                           4                           4                           4                                                 4                                        3                                        3                              4
+Belarus                                                         4                                                         4                           3                           2                           2                                                 2                                        4                                        4                              3
+Russia                                                          5                                                         5                           5                           5                           5                                                 5                                        5                                        5                              5
+Romania                                                         6                                                         6                           6                           6                           7                                                 7                                        6                                        6                              6
+Kazakhstan                                                      7                                                         7                           7                           7                           6                                                 6                                        7                                        7                              7
+India                                                           8                                                         8                           8                           8                           9                                                 9                                        8                                        8                              8
+Iran                                                            9                                                        11                           9                           9                           8                                                 8                                        9                                        9                              9
+Moldova                                                        10                                                         9                          10                          10                          10                                                10                                       10                                       10                             10
+Brazil                                                         11                                                        10                          11                          11                          11                                                11                                       11                                       11                             11
+South Africa                                                   12                                                        12                          12                          12                          12                                                12                                       12                                       13                             13
+Nigeria                                                        13                                                        13                          13                          13                          13                                                13                                       13                                       14                             12
+Ukraine                                                        14                                                        14                          14                          14                          15                                                15                                       14                                       12                             14
+Ghana                                                          15                                                        15                          15                          15                          14                                                14                                       15                                       15                             15
+
+=== Table 6, Panel C: temporal and source exceptions ===
+                                                    Spearman rho  mean abs. rank shift  max. rank shift  score of country  rank core  rank ext.
+specification                                                                                                                                  
+Ukraine: Gini 2021 (0.25, income-based survey)             0.964                  0.53                4             0.596         10         11
+Ukraine: Gini 2020 (0.256, WDI, consumption-based)         0.964                  0.53                4             0.591         10         12
+Ukraine: NPL ratio and Gini for 2021                       0.964                  0.53                4             0.596         10         11
+Belarus: mobile banking at sample median                   0.989                  0.27                2             0.809          2          2
+Belarus: mobile banking at sample minimum                  1.000                  0.00                0             0.749          4          3
+Belarus: mobile banking cell omitted                       0.989                  0.27                2             0.825          2          2
+Ukraine excluded (n = 14)                                  1.000                  0.00                0               NaN       <NA>       <NA>
+Belarus excluded (n = 14)                                  1.000                  0.00                0               NaN       <NA>       <NA>
+
+Ukraine with 2021 risk values: core 0.596, rank 10; extended rank 11
+
+=== Table 7: Monte Carlo uncertainty analysis (10000 runs) ===
+                rank core  rank ext.  median  p5  p95  min  max  share rank 1  share top 3  share bottom 3
+country                                                                                                   
+United Kingdom          1          1       1   1    1    1    1           1.0        1.000           0.000
+United States           2          3       2   2    4    2    8           0.0        0.936           0.000
+China                   3          4       4   3    6    2    8           0.0        0.432           0.000
+Belarus                 4          2       3   2    5    2    6           0.0        0.531           0.000
+Russia                  5         12       7   4   12    4   14           0.0        0.000           0.011
+Romania                 6          8       8   6   10    4   13           0.0        0.000           0.000
+Kazakhstan              7          6       6   4    8    2    9           0.0        0.015           0.000
+India                   8          7       7   5   11    3   13           0.0        0.001           0.001
+Iran                    9          5       6   3   10    2   13           0.0        0.084           0.002
+Moldova                10          9      11   9   13    7   14           0.0        0.000           0.212
+Brazil                 11         10      11  10   13    8   13           0.0        0.000           0.121
+South Africa           12         11      11   9   13    7   15           0.0        0.000           0.204
+Nigeria                13         14      14  12   15   10   15           0.0        0.000           0.906
+Ukraine                14         15      13   7   15    6   15           0.0        0.000           0.559
+Ghana                  15         13      14  13   15   12   15           0.0        0.000           0.984
+
+=== Table 8: Kazakhstan, sensitivity of the digital component ===
+                             cases  per_100k_adults  share  r_dig      R  dig_share  RAFII  adults_15plus  implied_total_offences
+digital risk indicator                                                                                                           
+WCI (cross-country proxy)      NaN              NaN    NaN  0.028  0.185      0.050  0.712            NaN                     NaN
+National data, 2021        21405.0          153.741  0.136  0.136  0.221      0.205  0.696     13922766.0              157389.706
+National data, 2022        20569.0          145.889  0.131  0.131  0.219      0.199  0.697     14099050.0              157015.267
+National data, 2023        21777.0          152.023  0.155  0.155  0.227      0.227  0.693     14324777.0              140496.774
+National data, 2024        22870.0          157.249  0.172  0.172  0.233      0.246  0.690     14543857.0              132965.116
+National data, 2025        28851.0          195.329  0.233  0.233  0.253      0.306  0.681     14770427.0              123824.034
+Held constant: A = 0.622, r_NPL = 0.300, r_Gini = 0.227
+
+All outputs written to ./output

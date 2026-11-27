@@ -1,0 +1,14 @@
+{
+  "title": "RAFII: Risk-Environment-Adjusted Financial Inclusion Index — replication code and data",
+  "upload_type": "software",
+  "description": "Replication package (Python code and data) for Sokira, Karbozova & Manich, 'Risk-environment-adjusted financial inclusion: A composite index for fifteen countries', Investment Management and Financial Innovations. The script reproduces every table and reported number, including sensitivity, robustness and Monte Carlo uncertainty analyses. Version 2.0.0 renames the index from QAFII (Quality-Adjusted Financial Inclusion Index) to RAFII; data, code logic and results are unchanged.",
+  "creators": [
+    {"name": "Sokira, Tatyana", "affiliation": "[AFFILIATION]", "orcid": "[ORCID]"},
+    {"name": "Karbozova, Arailym", "affiliation": "[AFFILIATION]", "orcid": "[ORCID]"},
+    {"name": "Manich, Slavica", "affiliation": "[AFFILIATION]", "orcid": "[ORCID]"}
+  ],
+  "version": "2.0.0",
+  "keywords": ["financial inclusion", "composite indicator", "index structure", "OECD/JRC methodology", "non-performing loans", "inequality", "cyber-fraud"],
+  "license": "MIT",
+  "access_right": "open"
+}

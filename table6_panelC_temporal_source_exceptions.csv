@@ -1,0 +1,9 @@
+specification,Spearman rho,mean abs. rank shift,max. rank shift,score of country,rank core,rank ext.
+"Ukraine: Gini 2021 (0.25, income-based survey)",0.964,0.53,4,0.596,10,11
+"Ukraine: Gini 2020 (0.256, WDI, consumption-based)",0.964,0.53,4,0.591,10,12
+Ukraine: NPL ratio and Gini for 2021,0.964,0.53,4,0.596,10,11
+Belarus: mobile banking at sample median,0.989,0.27,2,0.809,2,2
+Belarus: mobile banking at sample minimum,1.0,0.0,0,0.749,4,3
+Belarus: mobile banking cell omitted,0.989,0.27,2,0.825,2,2
+Ukraine excluded (n = 14),1.0,0.0,0,,,
+Belarus excluded (n = 14),1.0,0.0,0,,,

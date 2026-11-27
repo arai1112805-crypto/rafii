@@ -1,0 +1,5 @@
+,,npl,gini,wci
+theoretical,core,0.156,0.844,
+theoretical,extended,0.115,0.623,0.263
+goalpost,core,0.504,0.496,
+goalpost,extended,0.383,0.377,0.24

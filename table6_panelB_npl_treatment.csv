@@ -1,0 +1,10 @@
+treatment of the NPL ratio,Spearman rho,mean abs. rank shift,max. rank shift,mean displacement from access rank,rank Iran,rank Ukraine,rank Ghana,last,countries at cap,JRC flag after normalization
+"Baseline: piecewise, 5% = 0.5, upper goalpost 30%",1.0,0.0,0,2.53,9,14,15,Ghana,Ukraine,False
+"Linear, upper goalpost 10% (Iran, Ghana, Ukraine capped)",0.989,0.27,2,2.8,11,14,15,Ghana,"Iran, Ukraine, Ghana",False
+"Linear, upper goalpost 15%",0.996,0.13,1,2.67,9,14,15,Ghana,"Ukraine, Ghana",False
+"Linear, upper goalpost 20%",0.989,0.27,2,2.8,9,14,15,Ghana,"Ukraine, Ghana",False
+"Linear, upper goalpost 30%",0.979,0.67,2,2.67,8,15,14,Ukraine,Ukraine,True
+"Linear, no cap (upper goalpost = sample maximum)",0.979,0.67,2,2.67,8,15,14,Ukraine,none,True
+"Piecewise, 5% = 0.5, upper goalpost 20%",1.0,0.0,0,2.53,9,14,15,Ghana,"Ukraine, Ghana",False
+"Piecewise, 5% = 0.5, upper goalpost 40%",0.989,0.27,2,2.4,9,12,15,Ghana,none,False
+"Logarithmic, ln(1 + x)/ln(31)",0.993,0.27,1,2.8,9,14,15,Ghana,Ukraine,False

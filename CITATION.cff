@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this software."
+title: "RAFII: Risk-Environment-Adjusted Financial Inclusion Index — replication code and data"
+version: 2.0.0
+date-released: 2026-11-28
+license: MIT
+authors:
+  - family-names: Sokira
+    given-names: Tatyana
+  - family-names: Karbozova
+    given-names: Arailym
+  - family-names: Manich
+    given-names: Slavica

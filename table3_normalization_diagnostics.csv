@@ -1,0 +1,9 @@
+indicator,L,M,U,reference point,skewness,kurtosis (excess),JRC flag
+"Account ownership, %",0,50,100,Natural bounds of a share,-0.92,0.36,False
+"Card usage, %",0,50,100,Natural bounds of a share,-0.26,-1.81,False
+"Mobile banking, % of adults",0,50,100,Natural bounds of a share,-0.43,-0.01,False
+"Non-performing loans, %",0,5,30,"5% (EBA high-NPL threshold) = 0.5; 30% (median peak NPL in systemic crises, low- and middle-income countries) = 1; piecewise linear",2.23,4.42,True
+Gini coefficient,0.2,0.4,0.6,0.40 (international alert line) = 0.5,0.65,-0.46,False
+World Cybercrime Index,0,30,60,"Highest score in the 97-country index, approx. 60",1.61,2.53,False
+Internet fraud share (national variant),0,0.5,1,Natural bounds of a share,,,
+"Non-performing loans, after piecewise normalization",,,,,1.04,0.76,False

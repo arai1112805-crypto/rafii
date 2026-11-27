@@ -1,0 +1,16 @@
+specification,Spearman rho,mean abs. rank shift,max. rank shift,largest move
+Additive (fully compensatory),0.986,0.4,2,Ukraine up 2
+Harmonic mean,0.989,0.4,1,Russia down 1; Romania up 1; South Africa down 1; Ukraine down 1; Ghana up 1; Nigeria up 1
+"Bottleneck min(A, S)",0.961,0.93,2,United States down 2; Belarus up 2; Kazakhstan up 2; Russia down 2
+Weights 0.7 access / 0.3 risk,0.95,0.93,3,Iran up 3; Ukraine up 3
+Weights 0.3 access / 0.7 risk,0.936,1.2,3,Russia down 3; India up 3
+Extended version (adds WCI),0.846,1.73,7,Russia down 7
+Risk block: Gini only,0.764,2.4,7,United States down 7
+Risk block: NPL only,0.914,1.2,4,Russia down 4; Brazil up 4
+Access excluding account ownership,0.986,0.4,2,Iran up 2
+Access excluding card usage,0.925,1.2,5,India up 5
+Access excluding mobile banking,0.971,0.8,2,Belarus up 2; Nigeria up 2
+Mobile banking per account holder,0.993,0.27,1,Russia down 1; Romania up 1; South Africa down 1; Nigeria up 1
+Normalization: theoretical maxima,0.896,1.33,5,Ukraine up 5
+Normalization: min-max on observed values,0.957,0.93,3,Romania down 3
+Normalization: percentile ranks,0.954,0.93,3,India up 3

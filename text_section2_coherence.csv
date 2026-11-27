@@ -1,0 +1,7 @@
+,access,risk core,risk ext.
+acc,0.8,,
+card,0.87,,
+mob_pop,0.86,,
+npl,,0.84,0.74
+gini,,0.78,0.65
+wci,,,0.64
